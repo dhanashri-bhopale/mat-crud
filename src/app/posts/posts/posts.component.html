@@ -1,0 +1,47 @@
+<div class="container my-5">
+    <div class="row">
+        <div class="col-12 text-center mb-4">
+            <strong class="mr-3 post">Add Post</strong>
+            <button (click)="onPostAdd()" mat-mini-fab color="accent">
+          <mat-icon>add</mat-icon>
+        </button>
+        </div>
+
+    </div>
+    <div class="row">
+        <div class="col-md-6 offset-md-3 mb-4">
+            <app-posts-card *ngFor="let post of postArray"
+            [postObj]="post">
+            </app-posts-card>
+        </div>
+    </div>
+</div>
+
+<!-- <div class="container mt-5">
+    <div class="row">
+        <div class="col-12 text-center mb-4">
+            <strong class="mr-3 post">Add Post</strong>
+            <button mat-fab color="accent">
+          <mat-icon>add</mat-icon>
+        </button>
+        </div>
+
+    </div>
+    <div class="row">
+        <div class="col-md-6 offset-md-3 mb-4" *ngFor="let post of postArray">
+            <mat-card>
+                <mat-card-header>
+                    <h2 class="mb-0">{{post.title}}</h2>
+                </mat-card-header>
+                <mat-card-subtitle>{{post.postId}}</mat-card-subtitle>
+                <mat-card-content>
+                    <p class="mb-0">{{post.content}}</p>
+                </mat-card-content>
+                <mat-card-actions class="d-flex justify-content-between">
+                    <button mat-raised-button color="primary">Edit</button>
+                    <button mat-raised-button color="warn">Remove</button>
+                </mat-card-actions>
+            </mat-card>
+        </div>
+    </div>
+</div> -->

@@ -3,7 +3,9 @@
 // The list of file replacements can be found in `angular.json`.
 
 export const environment = {
-  production: false
+  production: false,
+  AUTH_URL : 'https://auth-git-main-iamrkjs-projects.vercel.app',
+  POST_URL : 'https://crud-df0a7-default-rtdb.firebaseio.com/'
 };
 
 /*

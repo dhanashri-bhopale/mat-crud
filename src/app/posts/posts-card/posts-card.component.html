@@ -1,0 +1,13 @@
+<mat-card class="mb-4">
+  <mat-card-title>
+    <h2 class="mb-0">{{ postObj.title }}</h2>
+  </mat-card-title>
+  <mat-card-subtitle>PostId : {{ postObj.postId }}</mat-card-subtitle>
+  <mat-card-content>
+    <p class="mb-0">{{ postObj.content }}</p>
+  </mat-card-content>
+  <mat-card-actions class="d-flex justify-content-between">
+    <button (click)="onEdit()" mat-raised-button color="primary">Edit</button>
+    <button (click)="onRemove()" mat-raised-button color="warn">Remove</button>
+  </mat-card-actions>
+</mat-card>
